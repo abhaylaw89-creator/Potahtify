@@ -1,0 +1,17 @@
+/target/
+/dist/
+*.exe
+*.pdb
+*.msi
+.env
+.env.*
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.m4a
+*.aac
+*.opus
+library.json
+song-info.json
+favourites.json
